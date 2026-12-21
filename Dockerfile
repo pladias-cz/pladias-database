@@ -1,4 +1,4 @@
-FROM ghcr.io/pladias-cz/database-base:main@sha256:db380cb385bee86480a7608e1e45cba5efc80e86e4db3ecd1f46e8fa10398111
+FROM ghcr.io/pladias-cz/database-base:main@sha256:32152bdf49fa891d3068f7ec3112be59a47be0aaaee18e1cedce398cdd805278
 
 LABEL org.opencontainers.image.source=https://github.com/pladias-cz/pladias-database
 LABEL org.opencontainers.image.description="Postgres/PostGIS base image for Pladias apps"
